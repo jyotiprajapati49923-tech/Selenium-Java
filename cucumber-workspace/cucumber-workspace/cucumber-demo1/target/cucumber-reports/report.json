@@ -1,0 +1,487 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 213700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookUpBrowser()"
+            }
+          },
+          {
+            "result": {
+              "duration": 72900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookUpDBConnection()"
+            }
+          },
+          {
+            "result": {
+              "duration": 140100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStepsWithTags.smopkeSetup()"
+            }
+          }
+        ],
+        "line": 4,
+        "name": "To test the registration",
+        "description": "",
+        "id": "testing-the-ecommerce-website;to-test-the-registration",
+        "after": [
+          {
+            "result": {
+              "duration": 50200,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookDownDBConnection()"
+            }
+          },
+          {
+            "result": {
+              "duration": 36300,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookDownBrowser()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 87861300,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "User is on the registration page",
+            "match": {
+              "location": "Demo04_TagsStepDefs.user_is_on_the_registration_page()"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "line": 3,
+            "name": "@SmokeTest"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 42800,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookUpBrowser()"
+            }
+          },
+          {
+            "result": {
+              "duration": 33100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookUpDBConnection()"
+            }
+          },
+          {
+            "result": {
+              "duration": 49900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStepsWithTags.systemSetup()"
+            }
+          },
+          {
+            "result": {
+              "duration": 30800,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStepsWithTags.smopkeSetup()"
+            }
+          }
+        ],
+        "line": 8,
+        "name": "To test the login",
+        "description": "",
+        "id": "testing-the-ecommerce-website;to-test-the-login",
+        "after": [
+          {
+            "result": {
+              "duration": 33000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookDownDBConnection()"
+            }
+          },
+          {
+            "result": {
+              "duration": 30700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookDownBrowser()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 53700,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "User is on the login page",
+            "match": {
+              "location": "Demo04_TagsStepDefs.user_is_on_the_login_page()"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "line": 7,
+            "name": "@SmokeTest"
+          },
+          {
+            "line": 7,
+            "name": "@SystemTest"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 39900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookUpBrowser()"
+            }
+          },
+          {
+            "result": {
+              "duration": 28800,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookUpDBConnection()"
+            }
+          },
+          {
+            "result": {
+              "duration": 47900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStepsWithTags.systemSetup()"
+            }
+          }
+        ],
+        "line": 12,
+        "name": "To test the select product",
+        "description": "",
+        "id": "testing-the-ecommerce-website;to-test-the-select-product",
+        "after": [
+          {
+            "result": {
+              "duration": 32700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookDownDBConnection()"
+            }
+          },
+          {
+            "result": {
+              "duration": 29500,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookDownBrowser()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 55600,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "User is on the select product page",
+            "match": {
+              "location": "Demo04_TagsStepDefs.user_is_on_the_select_product_page()"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "line": 11,
+            "name": "@SystemTest"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 47300,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookUpBrowser()"
+            }
+          },
+          {
+            "result": {
+              "duration": 32200,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookUpDBConnection()"
+            }
+          },
+          {
+            "result": {
+              "duration": 46000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStepsWithTags.systemSetup()"
+            }
+          }
+        ],
+        "line": 16,
+        "name": "To test the payment using debit card",
+        "description": "",
+        "id": "testing-the-ecommerce-website;to-test-the-payment-using-debit-card",
+        "after": [
+          {
+            "result": {
+              "duration": 143400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookDownDBConnection()"
+            }
+          },
+          {
+            "result": {
+              "duration": 70100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookDownBrowser()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 85100,
+              "status": "passed"
+            },
+            "line": 17,
+            "name": "User is on the debit card payment page",
+            "match": {
+              "location": "Demo04_TagsStepDefs.user_is_on_the_debit_card_payment_page()"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "line": 15,
+            "name": "@SystemTest"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 83600,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookUpBrowser()"
+            }
+          },
+          {
+            "result": {
+              "duration": 49400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookUpDBConnection()"
+            }
+          },
+          {
+            "result": {
+              "duration": 78000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStepsWithTags.systemSetup()"
+            }
+          }
+        ],
+        "line": 20,
+        "name": "To test the payment using credit card",
+        "description": "",
+        "id": "testing-the-ecommerce-website;to-test-the-payment-using-credit-card",
+        "after": [
+          {
+            "result": {
+              "duration": 72000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookDownDBConnection()"
+            }
+          },
+          {
+            "result": {
+              "duration": 42600,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookDownBrowser()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 113300,
+              "status": "passed"
+            },
+            "line": 21,
+            "name": "User is on the credit card payment page",
+            "match": {
+              "location": "Demo04_TagsStepDefs.user_is_on_the_credit_card_payment_page()"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "line": 19,
+            "name": "@SystemTest"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 132700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookUpBrowser()"
+            }
+          },
+          {
+            "result": {
+              "duration": 48000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookUpDBConnection()"
+            }
+          },
+          {
+            "result": {
+              "duration": 149500,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStepsWithTags.systemSetup()"
+            }
+          }
+        ],
+        "line": 24,
+        "name": "To test the payment using paytm",
+        "description": "",
+        "id": "testing-the-ecommerce-website;to-test-the-payment-using-paytm",
+        "after": [
+          {
+            "result": {
+              "duration": 82800,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookDownDBConnection()"
+            }
+          },
+          {
+            "result": {
+              "duration": 42400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "SharedStep.hookDownBrowser()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 80700,
+              "status": "passed"
+            },
+            "line": 25,
+            "name": "User is on the paytm payment page",
+            "match": {
+              "location": "Demo04_TagsStepDefs.user_is_on_the_paytm_payment_page()"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "line": 23,
+            "name": "@SystemTest"
+          }
+        ]
+      }
+    ],
+    "name": "Testing the ecommerce website",
+    "description": "",
+    "id": "testing-the-ecommerce-website",
+    "keyword": "Feature",
+    "uri": "Features/Demo04_Tags.feature"
+  }
+]
